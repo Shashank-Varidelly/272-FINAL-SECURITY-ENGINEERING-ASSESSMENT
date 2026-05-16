@@ -1,4 +1,4 @@
-# GhostTransfer
+# VaultDrop
 
 ## Setup
 
