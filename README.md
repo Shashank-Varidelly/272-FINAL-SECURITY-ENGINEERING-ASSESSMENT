@@ -1,4 +1,4 @@
-# Secure File Transfer
+# GhostTransfer
 
 ## Setup
 
